@@ -1,0 +1,59 @@
+apiVersion: org.containers.bootc/v1
+kind: BootcHost
+metadata:
+  name: host
+spec:
+  image:
+    image: ghcr.io/projectbluefin/utah@sha256:cfd25217323db742b8f2e32afd69f4b59183ec90a6ae16794ff77c52ed33e7b2
+    transport: registry
+  bootOrder: default
+status:
+  staged: null
+  booted:
+    image:
+      image:
+        image: ghcr.io/projectbluefin/utah@sha256:cfd25217323db742b8f2e32afd69f4b59183ec90a6ae16794ff77c52ed33e7b2
+        transport: registry
+      version: testing-20261209-dbcc2a4
+      timestamp: 2026-12-09T00:58:23Z
+      imageDigest: sha256:cfd25217323db742b8f2e32afd69f4b59183ec90a6ae16794ff77c52ed33e7b2
+      architecture: amd64
+    cachedUpdate: null
+    incompatible: false
+    pinned: false
+    softRebootCapable: false
+    downloadOnly: false
+    store: null
+    ostree: null
+    composefs:
+      verity: a53b76b3b052d0297c612727675726047af930c9ba25c2b75fe52aaee303f8e4f975ebbc7938b6efbc116e14d69b4fdbfdbdc85dca5fb389e52ef1c979fffec0
+      bootType: Bls
+      bootloader: grub
+      bootDigest: 3be852f2197d05a4c96e0385a69cc3c69b456b79bfeec8ed6d902fe95c7677b7
+      missingVerityAllowed: false
+  rollback:
+    image:
+      image:
+        image: ghcr.io/projectbluefin/utah:testing
+        transport: registry
+      version: testing-20261209-de43dc9
+      timestamp: 2026-12-09T08:06:25.053283069Z
+      imageDigest: sha256:2e2b744e435d9c83f312416e4db1833e3e23f80bb1cdc91b20a0f089c47375c5
+      architecture: amd64
+    cachedUpdate: null
+    incompatible: false
+    pinned: false
+    softRebootCapable: false
+    downloadOnly: false
+    store: null
+    ostree: null
+    composefs:
+      verity: e023e89b900a9872584c1f29749958aa385e79823bd9e25e7073119b75c55d4e5487a67a28963a9979d83dd6ba78948aea707b4eb4f287a5ca4efc49a3a0b29a
+      bootType: Bls
+      bootloader: grub
+      bootDigest: 9f08ab2ae8d50be380846c457de049b70c2cd7733a4c446b25b921b05883471a
+      missingVerityAllowed: false
+  rollbackQueued: false
+  type: null
+  usrOverlay: null
+  readOnly: false

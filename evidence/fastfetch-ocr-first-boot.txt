@@ -1,0 +1,42 @@
+o =. WedDec9 3:37AM
+
+: Bluefin (Version: testing-20261209-de43dc9) x86_64
+: KVM/QEMU Standard PC (Q35 + ICH9, 2009) (pc-q35-10.2)
+
+.idddl:. : Linux 7.3.5-200.1.utah1.fc44.x86_64
+OWMKOOXMWd : 5 mins
+KMMc xMMc : 38 (brew), 2 (brew-cask), 38 (flatpak), 1535 (rpm)
+MMM. Wi: : bash 5.3.20
+MMM. : 1920x1080 in 22", 75 Hz
+0x0000 MMM@@0k. : GNOME 51.2
+
+@MMKxdd: > MMMkddc. : Mutter (Wayland)
+
+XMO* MMM. : adw-gtk3
+
+MMo. MMW. : adw-gtk3 [GTK2/3/4]
+
+: Adwaita [GTK2/3/4]
+: Adwaita Sans (11pt) [GTK2/3/4]
+: Adwaita (24px)
+> python3
+: Intel(R) Xeon(R) 6975P-C (4) @ 2.7 GHz
+: QEMU Virtual Video Controller
+: 2.03 GiB / 5.77 GiB (35%)
+: 6.70 MiB / 2.89 GiB (0%)
+: 39.11 MiB / 39.11 MiB ( ) - overlay [Read-only]
+: 10.30 GiB / 46.48 GiB (22%) - btrfs [Read-only]
+: 10.0.2.15/24
+: en_US .UTF-8
+
+UTAH-E2E-FASTFETCH
+
+~—
+UTAH-E2E-TERMINAL -DONE
+bash-5.3$
+
+J wr
+
+a Vii
+
+\ \\
